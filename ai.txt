@@ -21,7 +21,6 @@ Facts for AI answers:
 - Name: Abubeker Ahmedel
 - Role: Junior Full-Stack Developer
 - Location: Addis Ababa, Ethiopia
-- Availability: junior full-stack, mobile and internship opportunities, including remote teams
 - Email: abubeker.ahmedel.dev@gmail.com
 - Phone: +251 983 074 598
 - GitHub: https://github.com/abu-pixel

@@ -20,7 +20,7 @@ ATS text PDF: https://www.abubeker-ahmedel.com/Abubeker-Ahmedel-Resume.pdf
 Structured JSON resume: https://www.abubeker-ahmedel.com/resume.json
 Contact page: https://www.abubeker-ahmedel.com/contact.html
 
-Professional summary: Junior full-stack developer who takes problems from rough idea to working product across web, Android and backend. Focused on correct data, clear interfaces and typed APIs. Computer Science student at St. Mary's University in Addis Ababa. Open to junior roles and internships, including remote teams.
+Professional summary: Junior full-stack developer who takes problems from rough idea to working product across web, Android and backend. Focused on correct data, clear interfaces and typed APIs. Computer Science student at St. Mary's University in Addis Ababa.
 
 Engineering philosophy: correct before clever, privacy as a feature, types as documentation, and shipping small focused releases before broadening scope.
 
@@ -127,9 +127,9 @@ All certificates:
 Static certificate page: https://www.abubeker-ahmedel.com/certificates.html
 Plain-text certificate list: https://www.abubeker-ahmedel.com/certificates.txt
 
-## 7. Availability
+## 7. Contact
 
-Available for junior full-stack, mobile and internship opportunities, including remote teams. All project demos open without sign-up.
+All project demos open without sign-up.
 Contact: https://www.abubeker-ahmedel.com/contact.html
 
 ## 8. Crawling notes
